@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A random Path of Exile 2 skill picker for theorycrafting inspiration.">
+  <title>Try Another Skill — PoE2 Randomizer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">TRY ANOTHER <span>SKILL</span></a>
+    <p>Choose constraints. Spin the wheel. Build the rest yourself.</p>
+  </header>
+
+  <main class="layout">
+    <aside class="panel filters-panel" aria-label="Skill filters">
+      <div class="panel-heading"><span>01</span><h1>Define the pool</h1></div>
+
+      <label class="field-label" for="searchInput">Search skills</label>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Arc, Calamity, Reap…" autocomplete="off">
+        <div id="searchResults" class="search-results" hidden></div>
+      </div>
+
+      <div class="filter-key" aria-label="Filter chip instructions">
+        <span><i class="key-include"></i> Included</span>
+        <span><i class="key-exclude"></i> Excluded</span>
+        <small>Click once to include, twice to exclude, three times to clear.</small>
+      </div>
+
+      <div class="field-row">
+        <span class="field-label">Required weapons</span>
+        <button id="clearWeapons" class="text-button" type="button">Clear</button>
+      </div>
+      <p class="field-note">Included weapons use OR matching. Excluded weapons remove any skill that requires them.</p>
+      <div id="weaponFilters" class="weapon-filter-list"></div>
+
+      <div class="field-row">
+        <span class="field-label">Tags</span>
+        <button id="clearTags" class="text-button" type="button">Clear</button>
+      </div>
+      <p class="field-note">A skill must contain every included tag and none of the excluded tags.</p>
+      <div id="tagFilters" class="tag-list"></div>
+
+      <label class="toggle-row">
+        <input id="specialToggle" type="checkbox">
+        <span class="toggle-ui"></span>
+        <span><strong>Include special / item-granted skills</strong><small>Hidden by default to avoid confusing newer players.</small></span>
+      </label>
+
+      <div class="filter-summary"><strong id="matchCount">0</strong><span>matching skills</span></div>
+      <button id="resetFilters" class="button secondary" type="button">Reset filters</button>
+    </aside>
+
+    <section class="stage">
+      <div class="panel-heading stage-heading"><span>02</span><h2>Let fate choose</h2></div>
+      <div class="wheel-shell">
+        <div class="pointer" aria-hidden="true"></div>
+        <svg id="wheel" viewBox="0 0 600 600" role="img" aria-label="Random skill wheel"></svg>
+        <button id="spinButton" class="spin-core" type="button"><span>SPIN</span><small>10 random skills</small></button>
+      </div>
+      <p class="wheel-note">Each spin creates a fresh wheel of up to 10 matching skills and selects only from the entries you can see.</p>
+      <p id="poolChangedNote" class="pool-changed" hidden>Filters changed. Spin or shuffle to load a new 10-skill wheel.</p>
+      <div class="stage-actions">
+        <button id="newWheelButton" class="button secondary" type="button">Shuffle 10 skills</button>
+        <button id="randomButton" class="button primary" type="button">Pick from full pool</button>
+      </div>
+    </section>
+
+    <aside class="panel result-panel" aria-live="polite">
+      <div class="panel-heading"><span>03</span><h2>Your starting point</h2></div>
+      <div id="emptyResult" class="empty-result"><div>?</div><p>Spin the wheel or pick directly from the full matching pool.</p></div>
+      <article id="resultCard" class="result-card" hidden>
+        <img id="resultIcon" alt="">
+        <p class="eyebrow">Try building around</p>
+        <h2 id="resultName"></h2>
+        <div id="resultTags" class="result-tags"></div>
+        <p id="resultWeapon" class="result-weapon"></p>
+        <a id="resultLink" class="button primary" target="_blank" rel="noreferrer">View on PoE2DB</a>
+        <button id="rerollButton" class="button secondary" type="button">Reroll</button>
+      </article>
+      <div class="philosophy"><strong>No build advice.</strong><p>The tool chooses the starting skill. Supports, gear, passives and interactions are entirely up to you.</p></div>
+    </aside>
+  </main>
+
+  <footer>
+    <p>This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Path of Exile 2, related terminology, and skill icons are &copy; Grinding Gear Games; icons are used for identification and fan reference only. We claim no ownership of game assets. Skill data was manually compiled with reference to PoE2DB. For personal, non-commercial fan use only.</p>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

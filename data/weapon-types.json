@@ -1,0 +1,132 @@
+[
+  {
+    "id": "claw",
+    "name": "Claws",
+    "group": "One-handed martial weapons"
+  },
+  {
+    "id": "dagger",
+    "name": "Daggers",
+    "group": "One-handed martial weapons"
+  },
+  {
+    "id": "wand",
+    "name": "Wands",
+    "group": "One-handed caster weapons"
+  },
+  {
+    "id": "one-hand-sword",
+    "name": "One Hand Swords",
+    "group": "One-handed martial weapons"
+  },
+  {
+    "id": "one-hand-axe",
+    "name": "One Hand Axes",
+    "group": "One-handed martial weapons"
+  },
+  {
+    "id": "one-hand-mace",
+    "name": "One Hand Maces",
+    "group": "One-handed martial weapons"
+  },
+  {
+    "id": "sceptre",
+    "name": "Sceptres",
+    "group": "One-handed caster weapons"
+  },
+  {
+    "id": "spear",
+    "name": "Spears",
+    "group": "One-handed martial weapons"
+  },
+  {
+    "id": "flail",
+    "name": "Flails",
+    "group": "One-handed martial weapons"
+  },
+  {
+    "id": "bow",
+    "name": "Bows",
+    "group": "Two-handed ranged weapons"
+  },
+  {
+    "id": "staff",
+    "name": "Staves",
+    "group": "Two-handed caster weapons"
+  },
+  {
+    "id": "two-hand-sword",
+    "name": "Two Hand Swords",
+    "group": "Two-handed martial weapons"
+  },
+  {
+    "id": "two-hand-axe",
+    "name": "Two Hand Axes",
+    "group": "Two-handed martial weapons"
+  },
+  {
+    "id": "two-hand-mace",
+    "name": "Two Hand Maces",
+    "group": "Two-handed martial weapons"
+  },
+  {
+    "id": "quarterstaff",
+    "name": "Quarterstaves",
+    "group": "Two-handed martial weapons"
+  },
+  {
+    "id": "crossbow",
+    "name": "Crossbows",
+    "group": "Two-handed ranged weapons"
+  },
+  {
+    "id": "trap",
+    "name": "Traps",
+    "group": "Two-handed ranged weapons"
+  },
+  {
+    "id": "talisman",
+    "name": "Talismans",
+    "group": "Two-handed martial weapons"
+  },
+  {
+    "id": "quiver",
+    "name": "Quivers",
+    "group": "Off-hand equipment"
+  },
+  {
+    "id": "shield",
+    "name": "Shields",
+    "group": "Off-hand equipment"
+  },
+  {
+    "id": "buckler",
+    "name": "Bucklers",
+    "group": "Off-hand equipment"
+  },
+  {
+    "id": "focus",
+    "name": "Foci",
+    "group": "Off-hand equipment"
+  },
+  {
+    "id": "unarmed",
+    "name": "Unarmed",
+    "group": "Special requirements"
+  },
+  {
+    "id": "any-martial-weapon",
+    "name": "Any Martial Weapon",
+    "group": "Special requirements"
+  },
+  {
+    "id": "shapeshift",
+    "name": "Shapeshift Form",
+    "group": "Special requirements"
+  },
+  {
+    "id": "no-weapon-requirement",
+    "name": "No Weapon Requirement",
+    "group": "Special requirements"
+  }
+]

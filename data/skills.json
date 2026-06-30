@@ -1,0 +1,7711 @@
+[
+  {
+    "id": "dnt-crushing-earth",
+    "name": "[DNT] Crushing Earth",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/DNT_Crushing_Earth",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AbsolutionBlast.webp"
+  },
+  {
+    "id": "abyssal-pact",
+    "name": "Abyssal Pact",
+    "tags": [
+      "AoE",
+      "Minion",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Abyssal_Pact",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AbyssDeathPactSkill.webp"
+  },
+  {
+    "id": "acidic-concoction",
+    "name": "Acidic Concoction",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Physical",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Acidic_Concoction",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionPoisonSkill.webp"
+  },
+  {
+    "id": "alchemist-s-boon",
+    "name": "Alchemist's Boon",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Alchemists_Boon",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AlchemistsBoonSkill.webp"
+  },
+  {
+    "id": "align-fate",
+    "name": "Align Fate",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Align_Fate",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidOracleSpellfluxSkill.webp"
+  },
+  {
+    "id": "ancestral-cry",
+    "name": "Ancestral Cry",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Conditional",
+      "Duration",
+      "Fire",
+      "Melee",
+      "Nova",
+      "Projectile",
+      "Slam",
+      "Trigger",
+      "Warcry"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ancestral_Cry",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarriorAncestralCry.webp"
+  },
+  {
+    "id": "ancestral-spirits",
+    "name": "Ancestral Spirits",
+    "tags": [
+      "Duration",
+      "Minion",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ancestral_Spirits",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteWarbringerDefenders.webp"
+  },
+  {
+    "id": "ancestral-warrior-totem",
+    "name": "Ancestral Warrior Totem",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Conditional",
+      "Duration",
+      "Melee",
+      "Meta",
+      "Totem"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Ancestral_Warrior_Totem",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteAncestralWarriorTotem.webp"
+  },
+  {
+    "id": "animus-exchange",
+    "name": "Animus Exchange",
+    "tags": [
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Animus_Exchange",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionAnimusExhange.webp"
+  },
+  {
+    "id": "animus-splinters",
+    "name": "Animus Splinters",
+    "tags": [
+      "Meta"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Animus_Splinters",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFalseLife.webp"
+  },
+  {
+    "id": "apocalypse",
+    "name": "Apocalypse",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Cold",
+      "Conditional",
+      "Duration",
+      "Fire",
+      "Lightning",
+      "Spell",
+      "Storm",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Apocalypse",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidShamanUnleashtheElementsSkill.webp"
+  },
+  {
+    "id": "arc",
+    "name": "Arc",
+    "tags": [
+      "Chaining",
+      "Lightning",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Arc",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressArc.webp"
+  },
+  {
+    "id": "archmage",
+    "name": "Archmage",
+    "tags": [
+      "Buff",
+      "Lightning",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Archmage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ArchmageSkill.webp"
+  },
+  {
+    "id": "archon-of-chayula",
+    "name": "Archon of Chayula",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Chaos",
+      "Conditional",
+      "Duration",
+      "Physical",
+      "Storm",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Archon_of_Chayula",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp"
+  },
+  {
+    "id": "arctic-armour",
+    "name": "Arctic Armour",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Persistent",
+      "Spell",
+      "Staged",
+      "Sustained"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Arctic_Armour",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressArcticArmour.webp"
+  },
+  {
+    "id": "arctic-howl",
+    "name": "Arctic Howl",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Cold",
+      "Duration",
+      "Nova",
+      "Shapeshift",
+      "Warcry",
+      "Werewolf"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Arctic_Howl",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidTundraHunter.webp"
+  },
+  {
+    "id": "armour-breaker",
+    "name": "Armour Breaker",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Physical",
+      "Strike"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Armour_Breaker",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteHeavyStrike.webp"
+  },
+  {
+    "id": "armour-piercing-rounds",
+    "name": "Armour Piercing Rounds",
+    "tags": [
+      "Ammunition",
+      "Attack",
+      "Physical",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Armour_Piercing_Rounds",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotPhysical.webp"
+  },
+  {
+    "id": "artillery-ballista",
+    "name": "Artillery Ballista",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Projectile",
+      "Sustained",
+      "Totem"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Artillery_Ballista",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercRipwireBallista.webp"
+  },
+  {
+    "id": "attrition",
+    "name": "Attrition",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Attrition",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AttritionSkill.webp"
+  },
+  {
+    "id": "axe-slash",
+    "name": "Axe Slash",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Axe_Slash",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandAxeDefaultSkill.webp"
+  },
+  {
+    "id": "azmerian-swarms",
+    "name": "Azmerian Swarms",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Duration",
+      "Fire",
+      "Lightning",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Azmerian_Swarms",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FluttermothSkillIcon.webp"
+  },
+  {
+    "id": "azmerian-wolf",
+    "name": "Azmerian Wolf",
+    "tags": [
+      "Companion",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Azmerian_Wolf",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThePackLeaderBaseMinionSkill.webp"
+  },
+  {
+    "id": "ball-lightning",
+    "name": "Ball Lightning",
+    "tags": [
+      "AoE",
+      "Chaining",
+      "Duration",
+      "Lightning",
+      "Projectile",
+      "Repeatable",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ball_Lightning",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBallLightning.webp"
+  },
+  {
+    "id": "barkskin",
+    "name": "Barkskin",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Barkskin",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBarkSkin.webp"
+  },
+  {
+    "id": "barrage",
+    "name": "Barrage",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Spell"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Barrage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBarrageSkill.webp"
+  },
+  {
+    "id": "barrier-invocation",
+    "name": "Barrier Invocation",
+    "tags": [
+      "Buff",
+      "Invocation",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Barrier_Invocation",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBarrierInvocation.webp"
+  },
+  {
+    "id": "berserk",
+    "name": "Berserk",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Berserk",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BeserkSkill.webp"
+  },
+  {
+    "id": "bind-spectre",
+    "name": "Bind Spectre",
+    "tags": [
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bind_Spectre",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBindSpectre.webp"
+  },
+  {
+    "id": "bitter-dead",
+    "name": "Bitter Dead",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bitter_Dead",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionBitterDead.webp"
+  },
+  {
+    "id": "black-powder-blitz",
+    "name": "Black Powder Blitz",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Detonator",
+      "Fire",
+      "Persistent",
+      "Physical",
+      "Travel"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Black_Powder_Blitz",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShankgonneSkill.webp"
+  },
+  {
+    "id": "blasphemy",
+    "name": "Blasphemy",
+    "tags": [
+      "AoE",
+      "Aura",
+      "Buff",
+      "Meta",
+      "Persistent"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Blasphemy",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBlasphemy.webp"
+  },
+  {
+    "id": "bleeding-concoction",
+    "name": "Bleeding Concoction",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Physical",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bleeding_Concoction",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionBleedSkill.webp"
+  },
+  {
+    "id": "blink",
+    "name": "Blink",
+    "tags": [
+      "Buff",
+      "Persistent",
+      "Spell",
+      "Travel"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Blink",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlinkReservation.webp"
+  },
+  {
+    "id": "blood-boil",
+    "name": "Blood Boil",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Duration",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Blood_Boil",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PrimalistBloodBoilsSkillIcon.webp"
+  },
+  {
+    "id": "blood-hunt",
+    "name": "Blood Hunt",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Payoff",
+      "Physical",
+      "Strike"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Blood_Hunt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBloodHuntSkillIcon.webp"
+  },
+  {
+    "id": "bloodhound-s-mark",
+    "name": "Bloodhound's Mark",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Mark",
+      "Payoff",
+      "Physical",
+      "Trigger"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bloodhounds_Mark",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.webp"
+  },
+  {
+    "id": "bone-blast",
+    "name": "Bone Blast",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bone_Blast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BoneBlastWeaponSkill.webp"
+  },
+  {
+    "id": "bone-cage",
+    "name": "Bone Cage",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Nova",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Bone_Cage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneCage.webp"
+  },
+  {
+    "id": "bone-offering",
+    "name": "Bone Offering",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Duration",
+      "Minion",
+      "Physical"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bone_Offering",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneOffering.webp"
+  },
+  {
+    "id": "boneshatter",
+    "name": "Boneshatter",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Boneshatter",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteBoneshatter.webp"
+  },
+  {
+    "id": "bonestorm",
+    "name": "Bonestorm",
+    "tags": [
+      "AoE",
+      "Channelling",
+      "Physical",
+      "Projectile",
+      "Spell"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bonestorm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneStorm.webp"
+  },
+  {
+    "id": "bow-shot",
+    "name": "Bow Shot",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bow_Shot",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BowDefaultSkill.webp"
+  },
+  {
+    "id": "briarpatch",
+    "name": "Briarpatch",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Duration",
+      "Persistent",
+      "Physical",
+      "Plant",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Briarpatch",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBriarpatch.webp"
+  },
+  {
+    "id": "bursting-fen-toad",
+    "name": "Bursting Fen Toad",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Physical",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Bursting_Fen_Toad",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MurkshaftToads.webp"
+  },
+  {
+    "id": "cackling-companions",
+    "name": "Cackling Companions",
+    "tags": [
+      "Companion",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cackling_Companions",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HandoftheClanSkill.webp"
+  },
+  {
+    "id": "called-shots",
+    "name": "Called Shots",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Meta",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Called_Shots",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeadeyeMarkMetagemSkill.webp"
+  },
+  {
+    "id": "cast-on-block",
+    "name": "Cast on Block",
+    "tags": [
+      "Buff",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Block",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnMeleeBlockSkill.webp"
+  },
+  {
+    "id": "cast-on-charm-use",
+    "name": "Cast on Charm Use",
+    "tags": [
+      "Buff",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Charm_Use",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnCharm.webp"
+  },
+  {
+    "id": "cast-on-critical",
+    "name": "Cast on Critical",
+    "tags": [
+      "Buff",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Critical",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnCritSkill.webp"
+  },
+  {
+    "id": "cast-on-dodge",
+    "name": "Cast on Dodge",
+    "tags": [
+      "Buff",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Dodge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnDodgeRollSkill.webp"
+  },
+  {
+    "id": "cast-on-elemental-ailment",
+    "name": "Cast on Elemental Ailment",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Elemental_Ailment",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastonFreezeShockIgnite.webp"
+  },
+  {
+    "id": "cast-on-freeze",
+    "name": "Cast on Freeze",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Freeze",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnFreezeSkill.webp"
+  },
+  {
+    "id": "cast-on-ignite",
+    "name": "Cast on Ignite",
+    "tags": [
+      "Buff",
+      "Fire",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Ignite",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnIgniteSkill.webp"
+  },
+  {
+    "id": "cast-on-minion-death",
+    "name": "Cast on Minion Death",
+    "tags": [
+      "Buff",
+      "Meta",
+      "Minion",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Minion_Death",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnMinionDeath.webp"
+  },
+  {
+    "id": "cast-on-shock",
+    "name": "Cast on Shock",
+    "tags": [
+      "Buff",
+      "Lightning",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cast_on_Shock",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnShockSkill.webp"
+  },
+  {
+    "id": "chaos-bolt",
+    "name": "Chaos Bolt",
+    "tags": [
+      "Chaos",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Chaos_Bolt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChaosBoltWeaponSkill.webp"
+  },
+  {
+    "id": "chaotic-surge",
+    "name": "Chaotic Surge",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Chaotic_Surge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SpireofIreSkillIcon.webp"
+  },
+  {
+    "id": "charge-regulation",
+    "name": "Charge Regulation",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Charge_Regulation",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChargeMasteryDeath.webp"
+  },
+  {
+    "id": "charged-staff",
+    "name": "Charged Staff",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Conditional",
+      "Duration",
+      "Lightning",
+      "Spell"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Charged_Staff",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkChargedStaff.webp"
+  },
+  {
+    "id": "claw-stab",
+    "name": "Claw Stab",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Claw_Stab",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandClawDefaultSkill.webp"
+  },
+  {
+    "id": "cluster-grenade",
+    "name": "Cluster Grenade",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Fire",
+      "Grenade",
+      "Projectile"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cluster_Grenade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercClusterGrenade.webp"
+  },
+  {
+    "id": "coiling-bolts",
+    "name": "Coiling Bolts",
+    "tags": [
+      "Chaos",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Coiling_Bolts",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CoilOfUndoingSkill.webp"
+  },
+  {
+    "id": "combat-frenzy",
+    "name": "Combat Frenzy",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Combat_Frenzy",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerCombatFrenzySkill.webp"
+  },
+  {
+    "id": "comet",
+    "name": "Comet",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Comet",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressComet.webp"
+  },
+  {
+    "id": "companion-0",
+    "name": "Companion: {0}",
+    "tags": [
+      "Companion",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Companion%3A_%7B0%7D",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressSummonCompanion.webp"
+  },
+  {
+    "id": "conductive-runes",
+    "name": "Conductive Runes",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Hazard",
+      "Lightning"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Conductive_Runes",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordHazard.webp"
+  },
+  {
+    "id": "conductivity",
+    "name": "Conductivity",
+    "tags": [
+      "AoE",
+      "Curse",
+      "Duration",
+      "Lightning",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Conductivity",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Conductivity.webp"
+  },
+  {
+    "id": "consecrate",
+    "name": "Consecrate",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Nova",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Consecrate",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/BuffIcons/consecrated.webp"
+  },
+  {
+    "id": "contagion",
+    "name": "Contagion",
+    "tags": [
+      "AoE",
+      "Chaos",
+      "Duration",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Contagion",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchContagion.webp"
+  },
+  {
+    "id": "convalescence",
+    "name": "Convalescence",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Persistent",
+      "Spell"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Convalescence",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ConvalescenceSkillIcon.webp"
+  },
+  {
+    "id": "crackling-palm",
+    "name": "Crackling Palm",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Lightning",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Crackling_Palm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThunderfistUniqueSkill.webp"
+  },
+  {
+    "id": "cross-slash",
+    "name": "Cross Slash",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Shapeshift",
+      "Werewolf"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cross_Slash",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidCrossSlash.webp"
+  },
+  {
+    "id": "crossbow-shot",
+    "name": "Crossbow Shot",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Crossbow_Shot",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShot.webp"
+  },
+  {
+    "id": "crushing-fear",
+    "name": "Crushing Fear",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Melee",
+      "Physical",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Crushing_Fear",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChokingMistsSkillIcon.webp"
+  },
+  {
+    "id": "cull-the-weak",
+    "name": "Cull The Weak",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Cull_The_Weak",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FrenziedLungeSkillIcon.webp"
+  },
+  {
+    "id": "dagger-stab",
+    "name": "Dagger Stab",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Dagger_Stab",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandDaggerDefaultSkill.webp"
+  },
+  {
+    "id": "dark-effigy",
+    "name": "Dark Effigy",
+    "tags": [
+      "AoE",
+      "Chaos",
+      "Duration",
+      "Projectile",
+      "Spell",
+      "Totem"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Dark_Effigy",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchDarkEffigy.webp"
+  },
+  {
+    "id": "dark-pact",
+    "name": "Dark Pact",
+    "tags": [
+      "AoE",
+      "Chaos",
+      "Minion",
+      "Nova",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Dark_Pact",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeathPactSkill.webp"
+  },
+  {
+    "id": "decompose",
+    "name": "Decompose",
+    "tags": [
+      "AoE",
+      "Chaos",
+      "Duration",
+      "Fire",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Decompose",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DecomposeSkill.webp"
+  },
+  {
+    "id": "defiance-banner",
+    "name": "Defiance Banner",
+    "tags": [
+      "AoE",
+      "Aura",
+      "Banner",
+      "Buff",
+      "Conditional",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Defiance_Banner",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DefianceBannerSkill.webp"
+  },
+  {
+    "id": "demon-form",
+    "name": "Demon Form",
+    "tags": [
+      "Buff",
+      "Shapeshift"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Demon_Form",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchTransformDemon.webp"
+  },
+  {
+    "id": "despair",
+    "name": "Despair",
+    "tags": [
+      "AoE",
+      "Chaos",
+      "Curse",
+      "Duration",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Despair",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Despair.webp"
+  },
+  {
+    "id": "detonate-dead",
+    "name": "Detonate Dead",
+    "tags": [
+      "AoE",
+      "Detonator",
+      "Fire",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Detonate_Dead",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchDetonateDead.webp"
+  },
+  {
+    "id": "detonate-living",
+    "name": "Detonate Living",
+    "tags": [
+      "AoE",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Detonate_Living",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionDetonateLiving.webp"
+  },
+  {
+    "id": "detonating-arrow",
+    "name": "Detonating Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Detonator",
+      "Fire",
+      "Projectile",
+      "Repeatable",
+      "Staged"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Detonating_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerDetonatingArrowSkill.webp"
+  },
+  {
+    "id": "devour",
+    "name": "Devour",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Shapeshift",
+      "Slam",
+      "Wyvern"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Devour",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidDevourShock.webp"
+  },
+  {
+    "id": "discipline",
+    "name": "Discipline",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Discipline",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DisciplineWeaponSkill.webp"
+  },
+  {
+    "id": "disengage",
+    "name": "Disengage",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike",
+      "Travel"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Disengage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ImpaleSkillIcon.webp"
+  },
+  {
+    "id": "dread-banner",
+    "name": "Dread Banner",
+    "tags": [
+      "AoE",
+      "Aura",
+      "Banner",
+      "Buff",
+      "Conditional",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Dread_Banner",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DreadBannerSkill.webp"
+  },
+  {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Slam"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Earthquake",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteEarthquake.webp"
+  },
+  {
+    "id": "earthshatter",
+    "name": "Earthshatter",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Slam"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Earthshatter",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteEarthshatter.webp"
+  },
+  {
+    "id": "electrocuting-arrow",
+    "name": "Electrocuting Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Lightning",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Electrocuting_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerElectrocutingRodSkill.webp"
+  },
+  {
+    "id": "elemental-conflux",
+    "name": "Elemental Conflux",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Duration",
+      "Fire",
+      "Lightning",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Elemental_Conflux",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalConfluxSkill.webp"
+  },
+  {
+    "id": "elemental-expression",
+    "name": "Elemental Expression",
+    "tags": [
+      "AoE",
+      "Chaining",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Projectile",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Elemental_Expression",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkInvokerWildStrike.webp"
+  },
+  {
+    "id": "elemental-invocation",
+    "name": "Elemental Invocation",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Fire",
+      "Invocation",
+      "Lightning",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Elemental_Invocation",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalInvocationSkill.webp"
+  },
+  {
+    "id": "elemental-storm",
+    "name": "Elemental Storm",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Duration",
+      "Fire",
+      "Lightning",
+      "Orb",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Elemental_Storm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressElementalStorm.webp"
+  },
+  {
+    "id": "elemental-sundering",
+    "name": "Elemental Sundering",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Melee",
+      "Nova",
+      "Payoff"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Elemental_Sundering",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressExtraElements.webp"
+  },
+  {
+    "id": "elemental-surge",
+    "name": "Elemental Surge",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Elemental_Surge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AmazonElementalInfusionSkillIcon.webp"
+  },
+  {
+    "id": "elemental-weakness",
+    "name": "Elemental Weakness",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Curse",
+      "Duration",
+      "Fire",
+      "Lightning",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Elemental_Weakness",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/elementalweakness.webp"
+  },
+  {
+    "id": "ember-fusillade",
+    "name": "Ember Fusillade",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Fire",
+      "Projectile",
+      "Repeatable",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ember_Fusillade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlazingCluster.webp"
+  },
+  {
+    "id": "emergency-reload",
+    "name": "Emergency Reload",
+    "tags": [
+      "Buff",
+      "Duration"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Emergency_Reload",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercEmergencyReload.webp"
+  },
+  {
+    "id": "encase-in-jade",
+    "name": "Encase in Jade",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Physical",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Encase_in_Jade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteWarbringerEncasedJade.webp"
+  },
+  {
+    "id": "enervating-nova",
+    "name": "Enervating Nova",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Lightning",
+      "Nova",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Enervating_Nova",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/EnervatingNovaWeaponSkill.webp"
+  },
+  {
+    "id": "enfeeble",
+    "name": "Enfeeble",
+    "tags": [
+      "AoE",
+      "Curse",
+      "Duration",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Enfeeble",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/enfeeble.webp"
+  },
+  {
+    "id": "entangle",
+    "name": "Entangle",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Physical",
+      "Plant",
+      "Repeatable",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Entangle",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidEntangle.webp"
+  },
+  {
+    "id": "escape-shot",
+    "name": "Escape Shot",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Projectile",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Escape_Shot",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerFrostEscapeShot.webp"
+  },
+  {
+    "id": "essence-drain",
+    "name": "Essence Drain",
+    "tags": [
+      "Chaos",
+      "Duration",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Essence_Drain",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchEssenceDrain.webp"
+  },
+  {
+    "id": "eternal-march",
+    "name": "Eternal March",
+    "tags": [
+      "Minion",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Eternal_March",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardforgedMinions.webp"
+  },
+  {
+    "id": "eternal-rage",
+    "name": "Eternal Rage",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Eternal_Rage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CeaselessRageSkill.webp"
+  },
+  {
+    "id": "explosive-concoction",
+    "name": "Explosive Concoction",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Fire",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Explosive_Concoction",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionFireSkill.webp"
+  },
+  {
+    "id": "explosive-grenade",
+    "name": "Explosive Grenade",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Detonator",
+      "Fire",
+      "Grenade",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Explosive_Grenade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExplosiveGrenade.webp"
+  },
+  {
+    "id": "explosive-shot",
+    "name": "Explosive Shot",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Detonator",
+      "Fire",
+      "Projectile"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Explosive_Shot",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotIncendiary.webp"
+  },
+  {
+    "id": "explosive-spear",
+    "name": "Explosive Spear",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Detonator",
+      "Duration",
+      "Fire",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Explosive_Spear",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressRemoteMineSpear.webp"
+  },
+  {
+    "id": "explosive-transmutation",
+    "name": "Explosive Transmutation",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Chaos",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Persistent",
+      "Physical",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Explosive_Transmutation",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionExplosiveTransmutation.webp"
+  },
+  {
+    "id": "exsanguinate",
+    "name": "Exsanguinate",
+    "tags": [
+      "Chaining",
+      "Duration",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Exsanguinate",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BloodTendrilsSkill.webp"
+  },
+  {
+    "id": "eye-of-winter",
+    "name": "Eye of Winter",
+    "tags": [
+      "Cold",
+      "Projectile",
+      "Spell"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Eye_of_Winter",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressEyeofWinter.webp"
+  },
+  {
+    "id": "falling-thunder",
+    "name": "Falling Thunder",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Melee",
+      "Projectile",
+      "Slam"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Falling_Thunder",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkLightningStrike.webp"
+  },
+  {
+    "id": "fangs-of-frost",
+    "name": "Fangs of Frost",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fangs_of_Frost",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FangsofFrostSkillIcon.webp"
+  },
+  {
+    "id": "feast-of-flesh",
+    "name": "Feast of Flesh",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Nova",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Feast_of_Flesh",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WeaponFeastofFlesh.webp"
+  },
+  {
+    "id": "feral-invocation",
+    "name": "Feral Invocation",
+    "tags": [
+      "Buff",
+      "Invocation",
+      "Meta",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Feral_Invocation",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFeralInvocation.webp"
+  },
+  {
+    "id": "ferocious-roar",
+    "name": "Ferocious Roar",
+    "tags": [
+      "AoE",
+      "Bear",
+      "Meta",
+      "Nova",
+      "Shapeshift",
+      "Warcry"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ferocious_Roar",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearWarcry.webp"
+  },
+  {
+    "id": "fire-spell-on-hit",
+    "name": "Fire Spell on Hit",
+    "tags": [
+      "Buff",
+      "Fire",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fire_Spell_on_Hit",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SmithOfKitavaTriggerFireballsSkillIcon.webp"
+  },
+  {
+    "id": "fireball",
+    "name": "Fireball",
+    "tags": [
+      "AoE",
+      "Fire",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fireball",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressGreaterFireball.webp"
+  },
+  {
+    "id": "firebolt",
+    "name": "Firebolt",
+    "tags": [
+      "AoE",
+      "Fire",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Firebolt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FireballSkillStaff.webp"
+  },
+  {
+    "id": "firestorm",
+    "name": "Firestorm",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Fire",
+      "Repeatable",
+      "Spell",
+      "Storm",
+      "Sustained"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Firestorm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchFirestorm.webp"
+  },
+  {
+    "id": "flail-strike",
+    "name": "Flail Strike",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "flail"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Flail_Strike",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FlailDefaultSkill.webp"
+  },
+  {
+    "id": "flame-breath",
+    "name": "Flame Breath",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Detonator",
+      "Duration",
+      "Fire",
+      "Shapeshift",
+      "Sustained",
+      "Wyvern"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Flame_Breath",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFlameBreath.webp"
+  },
+  {
+    "id": "flame-wall",
+    "name": "Flame Wall",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Fire",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Flame_Wall",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFlameWall.webp"
+  },
+  {
+    "id": "flameblast",
+    "name": "Flameblast",
+    "tags": [
+      "AoE",
+      "Channelling",
+      "Fire",
+      "Nova",
+      "Spell",
+      "Staged"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Flameblast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFlameblast.webp"
+  },
+  {
+    "id": "flammability",
+    "name": "Flammability",
+    "tags": [
+      "AoE",
+      "Curse",
+      "Duration",
+      "Fire",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Flammability",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Flammability.webp"
+  },
+  {
+    "id": "flash-grenade",
+    "name": "Flash Grenade",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Grenade",
+      "Projectile"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Flash_Grenade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FlashbangGrenade.webp"
+  },
+  {
+    "id": "flicker-strike",
+    "name": "Flicker Strike",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Flicker_Strike",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkFlickerStrikeTeleport.webp"
+  },
+  {
+    "id": "forge-hammer",
+    "name": "Forge Hammer",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Fire",
+      "Melee",
+      "Slam"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Forge_Hammer",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarriorForgeHammer.webp"
+  },
+  {
+    "id": "fortifying-cry",
+    "name": "Fortifying Cry",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Nova",
+      "Physical",
+      "Trigger",
+      "Warcry"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fortifying_Cry",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarriorShieldingCry.webp"
+  },
+  {
+    "id": "fragmentation-rounds",
+    "name": "Fragmentation Rounds",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Merging",
+      "Payoff",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fragmentation_Rounds",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotPhysical.webp"
+  },
+  {
+    "id": "fragments-of-the-past",
+    "name": "Fragments Of The Past",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Duration",
+      "Projectile",
+      "Sustained",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fragments_Of_The_Past",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFragmentsofthePast.webp"
+  },
+  {
+    "id": "freezing-mark",
+    "name": "Freezing Mark",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Duration",
+      "Mark"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Freezing_Mark",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FreezingMarkSkill.webp"
+  },
+  {
+    "id": "freezing-salvo",
+    "name": "Freezing Salvo",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Freezing_Salvo",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerFreezingSalvoSkill.webp"
+  },
+  {
+    "id": "freezing-shards",
+    "name": "Freezing Shards",
+    "tags": [
+      "Cold",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Freezing_Shards",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FreezingShardsStaff.webp"
+  },
+  {
+    "id": "frost-bomb",
+    "name": "Frost Bomb",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Duration",
+      "Orb",
+      "Remnant",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Frost_Bomb",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFrostBomb.webp"
+  },
+  {
+    "id": "frost-darts",
+    "name": "Frost Darts",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Payoff",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Frost_Darts",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FrostDartsSkillIcon.webp"
+  },
+  {
+    "id": "frost-wall",
+    "name": "Frost Wall",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Duration",
+      "Spell"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Frost_Wall",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFrostWall.webp"
+  },
+  {
+    "id": "frostbolt",
+    "name": "Frostbolt",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Frostbolt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFrostbolt.webp"
+  },
+  {
+    "id": "frostflame-nova",
+    "name": "Frostflame Nova",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Fire",
+      "Nova",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Frostflame_Nova",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFrostfireNova.webp"
+  },
+  {
+    "id": "frozen-locus",
+    "name": "Frozen Locus",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Duration",
+      "Melee"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Frozen_Locus",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkIceAmbush.webp"
+  },
+  {
+    "id": "fulminating-concoction",
+    "name": "Fulminating Concoction",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fulminating_Concoction",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionLightningSkill.webp"
+  },
+  {
+    "id": "fulmination",
+    "name": "Fulmination",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Lightning",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fulmination",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WrathAuraWeaponSkill.webp"
+  },
+  {
+    "id": "furious-slam",
+    "name": "Furious Slam",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Bear",
+      "Melee",
+      "Shapeshift",
+      "Slam"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Furious_Slam",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearSlam.webp"
+  },
+  {
+    "id": "fury-of-the-mountain",
+    "name": "Fury of the Mountain",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Bear",
+      "Channelling",
+      "Duration",
+      "Melee",
+      "Shapeshift",
+      "Slam",
+      "Sustained"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Fury_of_the_Mountain",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFuryoftheMountain.webp"
+  },
+  {
+    "id": "future-past",
+    "name": "Future-Past",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Future-Past",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HinekorasSightUnique.webp"
+  },
+  {
+    "id": "galvanic-field",
+    "name": "Galvanic Field",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Chaining",
+      "Duration",
+      "Lightning",
+      "Orb",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Galvanic_Field",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GalvanicFieldWeaponSkill.webp"
+  },
+  {
+    "id": "galvanic-shards",
+    "name": "Galvanic Shards",
+    "tags": [
+      "Ammunition",
+      "Attack",
+      "Chaining",
+      "Lightning",
+      "Merging",
+      "Projectile"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Galvanic_Shards",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotStormblast.webp"
+  },
+  {
+    "id": "gas-arrow",
+    "name": "Gas Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Duration",
+      "Fire",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Gas_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerGasCloudSkill.webp"
+  },
+  {
+    "id": "gas-grenade",
+    "name": "Gas Grenade",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Duration",
+      "Fire",
+      "Grenade",
+      "Projectile"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Gas_Grenade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ToxicGrenade.webp"
+  },
+  {
+    "id": "gathering-storm",
+    "name": "Gathering Storm",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Duration",
+      "Lightning",
+      "Melee",
+      "Travel"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Gathering_Storm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGatheringStorm.webp"
+  },
+  {
+    "id": "gemini-surge",
+    "name": "Gemini Surge",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Fire",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Gemini_Surge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AmazonElementalInfusionSkillIcon.webp"
+  },
+  {
+    "id": "ghost-dance",
+    "name": "Ghost Dance",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ghost_Dance",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGhostDance.webp"
+  },
+  {
+    "id": "glacial-bolt",
+    "name": "Glacial Bolt",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Cold",
+      "Duration",
+      "Projectile"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Glacial_Bolt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotPermafrost.webp"
+  },
+  {
+    "id": "glacial-cascade",
+    "name": "Glacial Cascade",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Melee",
+      "Payoff"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Glacial_Cascade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGlacialCascade.webp"
+  },
+  {
+    "id": "glacial-lance",
+    "name": "Glacial Lance",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Duration",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Glacial_Lance",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressGlacialLance.webp"
+  },
+  {
+    "id": "grim-feast",
+    "name": "Grim Feast",
+    "tags": [
+      "Buff",
+      "Minion",
+      "Persistent",
+      "Remnant",
+      "Spell"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Grim_Feast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchGrimFeast.webp"
+  },
+  {
+    "id": "grim-pillars",
+    "name": "Grim Pillars",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Duration",
+      "Nova",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Grim_Pillars",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionGrimPillars.webp"
+  },
+  {
+    "id": "hailstorm-rounds",
+    "name": "Hailstorm Rounds",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Cold",
+      "Projectile",
+      "Sustained"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hailstorm_Rounds",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiegeCascadePermafrost.webp"
+  },
+  {
+    "id": "hammer-of-the-gods",
+    "name": "Hammer of the Gods",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Conditional",
+      "Duration",
+      "Melee",
+      "Slam"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hammer_of_the_Gods",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteHammerOfTheGods.webp"
+  },
+  {
+    "id": "hand-of-chayula",
+    "name": "Hand of Chayula",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Melee",
+      "Meta",
+      "Strike"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hand_of_Chayula",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkHandOfChayula.webp"
+  },
+  {
+    "id": "harbinger-of-madness",
+    "name": "Harbinger of Madness",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Harbinger_of_Madness",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Murkmaw.webp"
+  },
+  {
+    "id": "heart-of-ice",
+    "name": "Heart of Ice",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Cold",
+      "Persistent",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Heart_of_Ice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChillingAuraSkillStaff.webp"
+  },
+  {
+    "id": "herald-of-ash",
+    "name": "Herald of Ash",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Duration",
+      "Fire",
+      "Herald",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Herald_of_Ash",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfAshSkill.webp"
+  },
+  {
+    "id": "herald-of-blood",
+    "name": "Herald of Blood",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Herald",
+      "Payoff",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Herald_of_Blood",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfBloodSkill.webp"
+  },
+  {
+    "id": "herald-of-ice",
+    "name": "Herald of Ice",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Cold",
+      "Herald",
+      "Payoff",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Herald_of_Ice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfIceSkill.webp"
+  },
+  {
+    "id": "herald-of-plague",
+    "name": "Herald of Plague",
+    "tags": [
+      "Buff",
+      "Chaos",
+      "Herald",
+      "Persistent"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Herald_of_Plague",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfAgonySkill.webp"
+  },
+  {
+    "id": "herald-of-the-royal-queen",
+    "name": "Herald of the Royal Queen",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Herald",
+      "Payoff",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Herald_of_the_Royal_Queen",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtziriHeraldOfBlood.webp"
+  },
+  {
+    "id": "herald-of-thunder",
+    "name": "Herald of Thunder",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Herald",
+      "Lightning",
+      "Payoff",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Herald_of_Thunder",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfThunderSkill.webp"
+  },
+  {
+    "id": "hexblast",
+    "name": "Hexblast",
+    "tags": [
+      "AoE",
+      "Chaos",
+      "Payoff",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hexblast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchHexBlast.webp"
+  },
+  {
+    "id": "high-velocity-rounds",
+    "name": "High Velocity Rounds",
+    "tags": [
+      "Ammunition",
+      "Attack",
+      "Duration",
+      "Payoff",
+      "Physical",
+      "Projectile"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/High_Velocity_Rounds",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotPhysical.webp"
+  },
+  {
+    "id": "hollow-focus",
+    "name": "Hollow Focus",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hollow_Focus",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistSpectralBellSkill.webp"
+  },
+  {
+    "id": "hollow-form",
+    "name": "Hollow Form",
+    "tags": [
+      "Attack",
+      "Channelling",
+      "Melee",
+      "Meta",
+      "Sustained"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hollow_Form",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistMantraofIllusionsSkill.webp"
+  },
+  {
+    "id": "hollow-resonance",
+    "name": "Hollow Resonance",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hollow_Resonance",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistCarrySpectralBellSkill.webp"
+  },
+  {
+    "id": "hollow-shell",
+    "name": "Hollow Shell",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Nova",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hollow_Shell",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionHollowShell.webp"
+  },
+  {
+    "id": "hypothermia",
+    "name": "Hypothermia",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Curse",
+      "Duration",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Hypothermia",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Frostbite.webp"
+  },
+  {
+    "id": "ice-nova",
+    "name": "Ice Nova",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Duration",
+      "Nova",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ice_Nova",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressIceNova.webp"
+  },
+  {
+    "id": "ice-shards",
+    "name": "Ice Shards",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Cold",
+      "Hazard",
+      "Projectile",
+      "Sustained"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ice_Shards",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotPermafrost.webp"
+  },
+  {
+    "id": "ice-shot",
+    "name": "Ice Shot",
+    "tags": [
+      "Attack",
+      "Cold",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ice_Shot",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerIceShot.webp"
+  },
+  {
+    "id": "ice-strike",
+    "name": "Ice Strike",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ice_Strike",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkComboAttack.webp"
+  },
+  {
+    "id": "ice-tipped-arrows",
+    "name": "Ice-Tipped Arrows",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Cold",
+      "Duration",
+      "Projectile",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ice-Tipped_Arrows",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShearingBolts.webp"
+  },
+  {
+    "id": "icestorm",
+    "name": "Icestorm",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Duration",
+      "Payoff",
+      "Repeatable",
+      "Spell",
+      "Storm",
+      "Sustained"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Icestorm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/IceStormSkillStaff.webp"
+  },
+  {
+    "id": "impurity",
+    "name": "Impurity",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Chaos",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Impurity",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofChaosWeaponSkill.webp"
+  },
+  {
+    "id": "incendiary-shot",
+    "name": "Incendiary Shot",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Fire",
+      "Merging",
+      "Projectile"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Incendiary_Shot",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotIncendiary.webp"
+  },
+  {
+    "id": "incinerate",
+    "name": "Incinerate",
+    "tags": [
+      "AoE",
+      "Channelling",
+      "Duration",
+      "Fire",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Incinerate",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressIncinerate.webp"
+  },
+  {
+    "id": "inevitable-agony",
+    "name": "Inevitable Agony",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Inevitable_Agony",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TemporalistSynchronisationofPainSkill.webp"
+  },
+  {
+    "id": "infernal-cry",
+    "name": "Infernal Cry",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Fire",
+      "Nova",
+      "Trigger",
+      "Warcry"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Infernal_Cry",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteInfernalCry.webp"
+  },
+  {
+    "id": "into-the-breach",
+    "name": "Into the Breach",
+    "tags": [
+      "Buff",
+      "Persistent",
+      "Remnant"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Into_the_Breach",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkBreachWalk.webp"
+  },
+  {
+    "id": "iron-ward",
+    "name": "Iron Ward",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Nova",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Iron_Ward",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WardingSteel.webp"
+  },
+  {
+    "id": "kelari-s-deception",
+    "name": "Kelari's Deception",
+    "tags": [
+      "AoE",
+      "Command",
+      "Duration",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Kelaris_Deception",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp"
+  },
+  {
+    "id": "kelari-s-judgment",
+    "name": "Kelari's Judgment",
+    "tags": [
+      "AoE",
+      "Channelling",
+      "Command",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Kelaris_Judgment",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp"
+  },
+  {
+    "id": "kelari-s-malediction",
+    "name": "Kelari's Malediction",
+    "tags": [
+      "Command",
+      "Duration",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Kelaris_Malediction",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSandDjinnCorpseBeetles.webp"
+  },
+  {
+    "id": "kelari-the-tainted-sands",
+    "name": "Kelari, the Tainted Sands",
+    "tags": [
+      "Command",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Kelari%2C_the_Tainted_Sands",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSummonSandDjinn.webp"
+  },
+  {
+    "id": "killing-palm",
+    "name": "Killing Palm",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Physical",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Killing_Palm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkKillingPalm.webp"
+  },
+  {
+    "id": "leap-slam",
+    "name": "Leap Slam",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Payoff",
+      "Slam",
+      "Travel"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Leap_Slam",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteLeapSlam.webp"
+  },
+  {
+    "id": "leylines",
+    "name": "Leylines",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Leylines",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionLeylines.webp"
+  },
+  {
+    "id": "life-remnants",
+    "name": "Life Remnants",
+    "tags": [
+      "Buff",
+      "Persistent",
+      "Remnant"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Life_Remnants",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BloodChannel.webp"
+  },
+  {
+    "id": "lightning-arrow",
+    "name": "Lightning Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaining",
+      "Lightning",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lightning_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerLightningArrow.webp"
+  },
+  {
+    "id": "lightning-bolt",
+    "name": "Lightning Bolt",
+    "tags": [
+      "AoE",
+      "Lightning",
+      "Repeatable",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lightning_Bolt",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LightningBoltSkillStaff.webp"
+  },
+  {
+    "id": "lightning-conduit",
+    "name": "Lightning Conduit",
+    "tags": [
+      "AoE",
+      "Lightning",
+      "Spell"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lightning_Conduit",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressLightningConduit.webp"
+  },
+  {
+    "id": "lightning-rod",
+    "name": "Lightning Rod",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Lightning",
+      "Projectile",
+      "Repeatable",
+      "Sustained"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lightning_Rod",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerLightningRodRainSkill.webp"
+  },
+  {
+    "id": "lightning-spear",
+    "name": "Lightning Spear",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lightning_Spear",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressStormSpear.webp"
+  },
+  {
+    "id": "lightning-warp",
+    "name": "Lightning Warp",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Lightning",
+      "Remnant",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lightning_Warp",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressLightningWarp.webp"
+  },
+  {
+    "id": "lingering-illusion",
+    "name": "Lingering Illusion",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Persistent",
+      "Remnant"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lingering_Illusion",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkLingeringIllusion.webp"
+  },
+  {
+    "id": "living-bomb",
+    "name": "Living Bomb",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Fire",
+      "Remnant",
+      "Spell"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Living_Bomb",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LivingBombWeaponSkill.webp"
+  },
+  {
+    "id": "lunar-assault",
+    "name": "Lunar Assault",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Melee",
+      "Shapeshift",
+      "Strike",
+      "Werewolf"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lunar_Assault",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidLunarAssault.webp"
+  },
+  {
+    "id": "lunar-blessing",
+    "name": "Lunar Blessing",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Cold",
+      "Duration",
+      "Shapeshift",
+      "Trigger",
+      "Warcry",
+      "Werewolf"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Lunar_Blessing",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidLunarBlessing.webp"
+  },
+  {
+    "id": "mace-strike",
+    "name": "Mace Strike",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mace_Strike",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandMaceDefaultSkill.webp"
+  },
+  {
+    "id": "magma-barrier",
+    "name": "Magma Barrier",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Fire",
+      "Melee",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [
+      "shield",
+      "buckler"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Magma_Barrier",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteMagmaBarrier.webp"
+  },
+  {
+    "id": "magnetic-salvo",
+    "name": "Magnetic Salvo",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Projectile"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Magnetic_Salvo",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerMagneticSalvo.webp"
+  },
+  {
+    "id": "malice",
+    "name": "Malice",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Malice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MaliceWeaponSkill.webp"
+  },
+  {
+    "id": "mana-drain",
+    "name": "Mana Drain",
+    "tags": [
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mana_Drain",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp"
+  },
+  {
+    "id": "mana-remnants",
+    "name": "Mana Remnants",
+    "tags": [
+      "Buff",
+      "Persistent",
+      "Remnant"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Mana_Remnants",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressEnergyRemnants.webp"
+  },
+  {
+    "id": "mana-tempest",
+    "name": "Mana Tempest",
+    "tags": [
+      "Buff",
+      "Lightning",
+      "Spell",
+      "Storm"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mana_Tempest",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressManaTempest.webp"
+  },
+  {
+    "id": "manifest-weapon",
+    "name": "Manifest Weapon",
+    "tags": [
+      "Companion",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Manifest_Weapon",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SmithOfKitavaCreateWeaponSkillIcon.webp"
+  },
+  {
+    "id": "mantra-of-destruction",
+    "name": "Mantra of Destruction",
+    "tags": [
+      "Buff",
+      "Chaos",
+      "Conditional",
+      "Duration"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mantra_of_Destruction",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkMantraofDestruction.webp"
+  },
+  {
+    "id": "maul",
+    "name": "Maul",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Bear",
+      "Melee",
+      "Shapeshift",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Maul",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearMaul.webp"
+  },
+  {
+    "id": "meditate",
+    "name": "Meditate",
+    "tags": [
+      "Channelling",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Meditate",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkInvokerMeditate.webp"
+  },
+  {
+    "id": "midnight-zenith",
+    "name": "Midnight Zenith",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Cold",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Midnight_Zenith",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/NattblomSkillIcon.webp"
+  },
+  {
+    "id": "mirage-archer",
+    "name": "Mirage Archer",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mirage_Archer",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LingeringMirageSkill.webp"
+  },
+  {
+    "id": "mirage-deadeye",
+    "name": "Mirage Deadeye",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mirage_Deadeye",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerDeadeyeMirageSkill.webp"
+  },
+  {
+    "id": "mirror-of-refraction",
+    "name": "Mirror of Refraction",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mirror_of_Refraction",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtzirisRule.webp"
+  },
+  {
+    "id": "mist-raven",
+    "name": "Mist Raven",
+    "tags": [
+      "Chaos",
+      "Companion",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mist_Raven",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MistRavenSummon.webp"
+  },
+  {
+    "id": "molten-blast",
+    "name": "Molten Blast",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Fire",
+      "Projectile"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Molten_Blast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteMoltenBlast.webp"
+  },
+  {
+    "id": "molten-crash",
+    "name": "Molten Crash",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Bear",
+      "Melee",
+      "Shapeshift",
+      "Slam",
+      "Travel"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Molten_Crash",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VesselofWrath.webp"
+  },
+  {
+    "id": "molten-shower",
+    "name": "Molten Shower",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Fire",
+      "Projectile",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Molten_Shower",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VolcanicEruptionSkillIcon.webp"
+  },
+  {
+    "id": "moment-of-vulnerability",
+    "name": "Moment of Vulnerability",
+    "tags": [
+      "AoE",
+      "Nova",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Moment_of_Vulnerability",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/DruidOracleRipFromTimeSkill.webp"
+  },
+  {
+    "id": "mortar-cannon",
+    "name": "Mortar Cannon",
+    "tags": [
+      "Duration",
+      "Grenade",
+      "Meta",
+      "Totem"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Mortar_Cannon",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GrenadeBallistaSkillIcon.webp"
+  },
+  {
+    "id": "navira-s-fracturing",
+    "name": "Navira's Fracturing",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Command"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Naviras_Fracturing",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp"
+  },
+  {
+    "id": "navira-s-oasis",
+    "name": "Navira's Oasis",
+    "tags": [
+      "AoE",
+      "Command",
+      "Duration"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Naviras_Oasis",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp"
+  },
+  {
+    "id": "navira-s-well",
+    "name": "Navira's Well",
+    "tags": [
+      "Command",
+      "Duration"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Naviras_Well",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp"
+  },
+  {
+    "id": "navira-the-last-mirage",
+    "name": "Navira, the Last Mirage",
+    "tags": [
+      "Cold",
+      "Command",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Navira%2C_the_Last_Mirage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSummonWaterDjinn.webp"
+  },
+  {
+    "id": "oil-barrage",
+    "name": "Oil Barrage",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Projectile",
+      "Shapeshift",
+      "Sustained",
+      "Wyvern"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Oil_Barrage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidElectricSpittle.webp"
+  },
+  {
+    "id": "oil-grenade",
+    "name": "Oil Grenade",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Fire",
+      "Grenade",
+      "Projectile"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Oil_Grenade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OilGrenade.webp"
+  },
+  {
+    "id": "orb-of-storms",
+    "name": "Orb of Storms",
+    "tags": [
+      "AoE",
+      "Chaining",
+      "Duration",
+      "Lightning",
+      "Orb",
+      "Remnant",
+      "Repeatable",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Orb_of_Storms",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressOrbOfStorms.webp"
+  },
+  {
+    "id": "overwhelming-presence",
+    "name": "Overwhelming Presence",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Overwhelming_Presence",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OverwhelmingPressureSkill.webp"
+  },
+  {
+    "id": "pain-offering",
+    "name": "Pain Offering",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Duration",
+      "Minion"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Pain_Offering",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchPainOffering.webp"
+  },
+  {
+    "id": "parry",
+    "name": "Parry",
+    "tags": [
+      "Attack",
+      "Channelling",
+      "Duration",
+      "Melee",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Parry",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBucklerParry.webp"
+  },
+  {
+    "id": "perfect-strike",
+    "name": "Perfect Strike",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Fire",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Perfect_Strike",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BrutePerfectStrike.webp"
+  },
+  {
+    "id": "permafrost-bolts",
+    "name": "Permafrost Bolts",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Cold",
+      "Merging",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Permafrost_Bolts",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotPermafrost.webp"
+  },
+  {
+    "id": "phantasmal-arrow",
+    "name": "Phantasmal Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Fire",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Phantasmal_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GhostfuseArrow.webp"
+  },
+  {
+    "id": "pinnacle-of-power",
+    "name": "Pinnacle of Power",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Conditional",
+      "Duration",
+      "Fire",
+      "Lightning",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Pinnacle_of_Power",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalPowerSkillWand.webp"
+  },
+  {
+    "id": "plague-bearer",
+    "name": "Plague Bearer",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Chaos",
+      "Nova",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Plague_Bearer",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPlagueBearerSkill.webp"
+  },
+  {
+    "id": "plasma-blast",
+    "name": "Plasma Blast",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Lightning",
+      "Projectile"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Plasma_Blast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotStormblast.webp"
+  },
+  {
+    "id": "poisonburst-arrow",
+    "name": "Poisonburst Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Duration",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Poisonburst_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonBurstArrow.webp"
+  },
+  {
+    "id": "pounce",
+    "name": "Pounce",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Mark",
+      "Melee",
+      "Meta",
+      "Minion",
+      "Shapeshift",
+      "Slam",
+      "Travel",
+      "Trigger",
+      "Werewolf"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Pounce",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWolfLeapAttack.webp"
+  },
+  {
+    "id": "power-siphon",
+    "name": "Power Siphon",
+    "tags": [
+      "Physical",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Power_Siphon",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerSiphonWeaponSkill.webp"
+  },
+  {
+    "id": "powered-by-verisium",
+    "name": "Powered by Verisium",
+    "tags": [
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Powered_by_Verisium",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumInfusion.webp"
+  },
+  {
+    "id": "primal-bounty",
+    "name": "Primal Bounty",
+    "tags": [
+      "Buff",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Primal_Bounty",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerOwlFeathersSkill.webp"
+  },
+  {
+    "id": "primal-strikes",
+    "name": "Primal Strikes",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Melee",
+      "Payoff",
+      "Strike"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Primal_Strikes",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PrimalStrikesSkillIcon.webp"
+  },
+  {
+    "id": "profane-ritual",
+    "name": "Profane Ritual",
+    "tags": [
+      "AoE",
+      "Chaos",
+      "Duration",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Profane_Ritual",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchProfaneRitual.webp"
+  },
+  {
+    "id": "punch",
+    "name": "Punch",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Punch",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/UnarmedDefaultSkill.webp"
+  },
+  {
+    "id": "purity-of-fire",
+    "name": "Purity of Fire",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Fire",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Purity_of_Fire",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofFireWeaponSkill.webp"
+  },
+  {
+    "id": "purity-of-ice",
+    "name": "Purity of Ice",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Cold",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Purity_of_Ice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofColdWeaponSkill.webp"
+  },
+  {
+    "id": "purity-of-lightning",
+    "name": "Purity of Lightning",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Lightning",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Purity_of_Lightning",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofLightningWeaponSkill.webp"
+  },
+  {
+    "id": "quarterstaff-strike",
+    "name": "Quarterstaff Strike",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Quarterstaff_Strike",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/QuarterstaffDefaultSkill.webp"
+  },
+  {
+    "id": "queen-s-procession",
+    "name": "Queen's Procession",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Queens_Procession",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RitualistQueenInTheMistsSkill.webp"
+  },
+  {
+    "id": "raging-spirits",
+    "name": "Raging Spirits",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Fire",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Raging_Spirits",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchReservationRaginSpirits.webp"
+  },
+  {
+    "id": "rain-of-arrows",
+    "name": "Rain of Arrows",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Projectile",
+      "Sustained"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rain_of_Arrows",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerRainOfArrowsSkill.webp"
+  },
+  {
+    "id": "rain-of-blades",
+    "name": "Rain of Blades",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Duration",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rain_of_Blades",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRainofBlades.webp"
+  },
+  {
+    "id": "raise-shield",
+    "name": "Raise Shield",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Melee",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Raise_Shield",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldBlock.webp"
+  },
+  {
+    "id": "raise-zombie",
+    "name": "Raise Zombie",
+    "tags": [
+      "Duration",
+      "Minion",
+      "Physical"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Raise_Zombie",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchRaiseZombie.webp"
+  },
+  {
+    "id": "rake",
+    "name": "Rake",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Physical",
+      "Strike"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rake",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBloodHunt.webp"
+  },
+  {
+    "id": "rampage",
+    "name": "Rampage",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Bear",
+      "Channelling",
+      "Melee",
+      "Shapeshift",
+      "Slam",
+      "Sustained",
+      "Travel"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rampage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearRampage.webp"
+  },
+  {
+    "id": "rapid-assault",
+    "name": "Rapid Assault",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Physical",
+      "Strike"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rapid_Assault",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressRapidAssault.webp"
+  },
+  {
+    "id": "rapid-shot",
+    "name": "Rapid Shot",
+    "tags": [
+      "Ammunition",
+      "Attack",
+      "Fire",
+      "Projectile"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rapid_Shot",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotIncendiary.webp"
+  },
+  {
+    "id": "ravenous-swarm",
+    "name": "Ravenous Swarm",
+    "tags": [
+      "Buff",
+      "Chaos",
+      "Duration",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ravenous_Swarm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchRavenousSwarm.webp"
+  },
+  {
+    "id": "reap",
+    "name": "Reap",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Physical",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Reap",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ReapWeaponSkill.webp"
+  },
+  {
+    "id": "reaper-s-invocation",
+    "name": "Reaper's Invocation",
+    "tags": [
+      "Buff",
+      "Invocation",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Reapers_Invocation",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MeleeInvocationSkill.webp"
+  },
+  {
+    "id": "refutation",
+    "name": "Refutation",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Refutation",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunicFortress.webp"
+  },
+  {
+    "id": "remnants-of-kalguur",
+    "name": "Remnants of Kalguur",
+    "tags": [
+      "Buff",
+      "Persistent",
+      "Remnant"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Remnants_of_Kalguur",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRemnantsofKalguur.webp"
+  },
+  {
+    "id": "rend",
+    "name": "Rend",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Shapeshift",
+      "Strike",
+      "Wyvern"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rend",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWyvernSwipe.webp"
+  },
+  {
+    "id": "repulsion",
+    "name": "Repulsion",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Curse",
+      "Duration",
+      "Physical",
+      "Repeatable",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Repulsion",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionMarkofRepulsion.webp"
+  },
+  {
+    "id": "requiem",
+    "name": "Requiem",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Cold",
+      "Conditional",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Requiem",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RequiemChargeSkillCrossbow.webp"
+  },
+  {
+    "id": "resonating-shield",
+    "name": "Resonating Shield",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Melee",
+      "Physical",
+      "Sustained"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "shield",
+      "buckler"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Resonating_Shield",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteResonatingShield.webp"
+  },
+  {
+    "id": "rhoa-mount",
+    "name": "Rhoa Mount",
+    "tags": [
+      "Buff",
+      "Companion",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rhoa_Mount",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RhoaMountSkillIcon.webp"
+  },
+  {
+    "id": "righteous-descent",
+    "name": "Righteous Descent",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Melee",
+      "Physical",
+      "Slam",
+      "Travel"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Righteous_Descent",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChallengersAscentSkill.webp"
+  },
+  {
+    "id": "rite-of-restoration",
+    "name": "Rite of Restoration",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Spell",
+      "Staged"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rite_of_Restoration",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuskofDreamsSkill.webp"
+  },
+  {
+    "id": "ritual-sacrifice",
+    "name": "Ritual Sacrifice",
+    "tags": [
+      "Buff",
+      "Duration"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ritual_Sacrifice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PrimalistStabCorpseSkillIcon.webp"
+  },
+  {
+    "id": "rolling-magma",
+    "name": "Rolling Magma",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Detonator",
+      "Fire",
+      "Projectile",
+      "Shapeshift",
+      "Wyvern"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rolling_Magma",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidRollingMagma.webp"
+  },
+  {
+    "id": "rolling-slam",
+    "name": "Rolling Slam",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Slam"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Rolling_Slam",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteDoubleSlam.webp"
+  },
+  {
+    "id": "runic-reprieve",
+    "name": "Runic Reprieve",
+    "tags": [
+      "Channelling",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Runic_Reprieve",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionKalguuranWard.webp"
+  },
+  {
+    "id": "runic-tempering",
+    "name": "Runic Tempering",
+    "tags": [
+      "Channelling"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Runic_Tempering",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SerlesMasterwork.webp"
+  },
+  {
+    "id": "ruzhan-s-fury",
+    "name": "Ruzhan's Fury",
+    "tags": [
+      "AoE",
+      "Command",
+      "Fire",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ruzhans_Fury",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp"
+  },
+  {
+    "id": "ruzhan-s-reckoning",
+    "name": "Ruzhan's Reckoning",
+    "tags": [
+      "AoE",
+      "Command",
+      "Fire"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ruzhans_Reckoning",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp"
+  },
+  {
+    "id": "ruzhan-s-trap",
+    "name": "Ruzhan's Trap",
+    "tags": [
+      "AoE",
+      "Command",
+      "Duration",
+      "Fire",
+      "Hazard",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "trap"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ruzhans_Trap",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp"
+  },
+  {
+    "id": "ruzhan-the-blazing-sword",
+    "name": "Ruzhan, the Blazing Sword",
+    "tags": [
+      "Command",
+      "Fire",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Ruzhan%2C_the_Blazing_Sword",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSummonFireDjinn.webp"
+  },
+  {
+    "id": "sacrifice",
+    "name": "Sacrifice",
+    "tags": [
+      "Buff",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Sacrifice",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HarvesterSkill.webp"
+  },
+  {
+    "id": "sanguine-revelry",
+    "name": "Sanguine Revelry",
+    "tags": [
+      "Buff",
+      "Persistent",
+      "Remnant"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Sanguine_Revelry",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CrimsonChrysalis.webp"
+  },
+  {
+    "id": "savage-fury",
+    "name": "Savage Fury",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Savage_Fury",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWildBeast.webp"
+  },
+  {
+    "id": "scavenged-plating",
+    "name": "Scavenged Plating",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Scavenged_Plating",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteScavengedPlating.webp"
+  },
+  {
+    "id": "seismic-cry",
+    "name": "Seismic Cry",
+    "tags": [
+      "AoE",
+      "Nova",
+      "Physical",
+      "Warcry"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Seismic_Cry",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteSeismicCry.webp"
+  },
+  {
+    "id": "shard-scavenger",
+    "name": "Shard Scavenger",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Duration",
+      "Fire",
+      "Lightning",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shard_Scavenger",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercShardDespoiler.webp"
+  },
+  {
+    "id": "shattering-concoction",
+    "name": "Shattering Concoction",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Projectile"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shattering_Concoction",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionColdSkill.webp"
+  },
+  {
+    "id": "shattering-palm",
+    "name": "Shattering Palm",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Melee",
+      "Strike",
+      "Trigger"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shattering_Palm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkShatteringPalm.webp"
+  },
+  {
+    "id": "shattering-spite",
+    "name": "Shattering Spite",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Fire",
+      "Lightning",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shattering_Spite",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtzirisContempt.webp"
+  },
+  {
+    "id": "shield-charge",
+    "name": "Shield Charge",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Melee",
+      "Physical",
+      "Travel"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "shield",
+      "buckler"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shield_Charge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldCharge.webp"
+  },
+  {
+    "id": "shield-wall",
+    "name": "Shield Wall",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Physical"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "shield",
+      "buckler"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shield_Wall",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldWall.webp"
+  },
+  {
+    "id": "shockburst-rounds",
+    "name": "Shockburst Rounds",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Payoff",
+      "Projectile"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shockburst_Rounds",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotStormblast.webp"
+  },
+  {
+    "id": "shockchain-arrow",
+    "name": "Shockchain Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaining",
+      "Lightning",
+      "Payoff",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shockchain_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShockchainSkill.webp"
+  },
+  {
+    "id": "shockwave-totem",
+    "name": "Shockwave Totem",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Nova",
+      "Slam",
+      "Totem"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shockwave_Totem",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShockwaveTotem.webp"
+  },
+  {
+    "id": "shred",
+    "name": "Shred",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Melee",
+      "Payoff",
+      "Projectile",
+      "Shapeshift",
+      "Strike",
+      "Trigger",
+      "Werewolf"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Shred",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFrozenClaws.webp"
+  },
+  {
+    "id": "siege-ballista",
+    "name": "Siege Ballista",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Fire",
+      "Projectile",
+      "Repeatable",
+      "Sustained",
+      "Totem"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Siege_Ballista",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercArtilleryBallista.webp"
+  },
+  {
+    "id": "siege-cascade",
+    "name": "Siege Cascade",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Projectile",
+      "Sustained"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Siege_Cascade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiegeCascadePhysical.webp"
+  },
+  {
+    "id": "sigil-of-power",
+    "name": "Sigil of Power",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Spell",
+      "Staged"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Sigil_of_Power",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SigilofPowerWeaponSkill.webp"
+  },
+  {
+    "id": "siphon-elements",
+    "name": "Siphon Elements",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Persistent",
+      "Remnant"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Siphon_Elements",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiphonElements.webp"
+  },
+  {
+    "id": "siphoning-strike",
+    "name": "Siphoning Strike",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Melee",
+      "Payoff",
+      "Strike"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Siphoning_Strike",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkSiphoningStrike.webp"
+  },
+  {
+    "id": "skeletal-arsonist",
+    "name": "Skeletal Arsonist",
+    "tags": [
+      "Detonator",
+      "Fire",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skeletal_Arsonist",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchArsonistSkeleton.webp"
+  },
+  {
+    "id": "skeletal-brute",
+    "name": "Skeletal Brute",
+    "tags": [
+      "Minion",
+      "Payoff",
+      "Persistent",
+      "Physical",
+      "Warcry"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skeletal_Brute",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBruteSkeleton.webp"
+  },
+  {
+    "id": "skeletal-cleric",
+    "name": "Skeletal Cleric",
+    "tags": [
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skeletal_Cleric",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchClericSkeleton.webp"
+  },
+  {
+    "id": "skeletal-frost-mage",
+    "name": "Skeletal Frost Mage",
+    "tags": [
+      "Cold",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skeletal_Frost_Mage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchFrostSkeleton.webp"
+  },
+  {
+    "id": "skeletal-reaver",
+    "name": "Skeletal Reaver",
+    "tags": [
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skeletal_Reaver",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchReaverSkeleton.webp"
+  },
+  {
+    "id": "skeletal-sniper",
+    "name": "Skeletal Sniper",
+    "tags": [
+      "Chaos",
+      "Fire",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skeletal_Sniper",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchArcherSkeleton.webp"
+  },
+  {
+    "id": "skeletal-storm-mage",
+    "name": "Skeletal Storm Mage",
+    "tags": [
+      "Lightning",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skeletal_Storm_Mage",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchStormSkeleton.webp"
+  },
+  {
+    "id": "skeletal-warrior",
+    "name": "Skeletal Warrior",
+    "tags": [
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skeletal_Warrior",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp"
+  },
+  {
+    "id": "skyfall",
+    "name": "Skyfall",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Conditional",
+      "Minion",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Skyfall",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumComet.webp"
+  },
+  {
+    "id": "snap",
+    "name": "Snap",
+    "tags": [
+      "AoE",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Payoff",
+      "Remnant",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Snap",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressColdSnap.webp"
+  },
+  {
+    "id": "snipe",
+    "name": "Snipe",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Cold",
+      "Payoff",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Snipe",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerSnipeShotArrow.webp"
+  },
+  {
+    "id": "sniper-s-mark",
+    "name": "Sniper's Mark",
+    "tags": [
+      "Duration",
+      "Mark"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Snipers_Mark",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/projectileweakness.webp"
+  },
+  {
+    "id": "soaring-midnight",
+    "name": "Soaring Midnight",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Melee",
+      "Physical",
+      "Projectile",
+      "Slam",
+      "Travel"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Soaring_Midnight",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShieldNightfall1.webp"
+  },
+  {
+    "id": "solar-orb",
+    "name": "Solar Orb",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Fire",
+      "Orb",
+      "Repeatable",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Solar_Orb",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSolarOrb.webp"
+  },
+  {
+    "id": "sorcery-ward",
+    "name": "Sorcery Ward",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Persistent",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Sorcery_Ward",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchunterSpellAegis.webp"
+  },
+  {
+    "id": "soul-offering",
+    "name": "Soul Offering",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Minion"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Soul_Offering",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchPowerOffering.webp"
+  },
+  {
+    "id": "soulrend",
+    "name": "Soulrend",
+    "tags": [
+      "Chaos",
+      "Duration",
+      "Projectile",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Soulrend",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Soulrend.webp"
+  },
+  {
+    "id": "spark",
+    "name": "Spark",
+    "tags": [
+      "Cold",
+      "Duration",
+      "Lightning",
+      "Projectile",
+      "Repeatable",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spark",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSpark.webp"
+  },
+  {
+    "id": "spear-of-solaris",
+    "name": "Spear of Solaris",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Conditional",
+      "Fire",
+      "Projectile",
+      "Sustained"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spear_of_Solaris",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SolarisSpearSkillIcon.webp"
+  },
+  {
+    "id": "spear-stab",
+    "name": "Spear Stab",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spear_Stab",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwoHandSpearDefaultSkill.webp"
+  },
+  {
+    "id": "spear-throw",
+    "name": "Spear Throw",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spear_Throw",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressIceSpear.webp"
+  },
+  {
+    "id": "spearfield",
+    "name": "Spearfield",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Hazard",
+      "Melee",
+      "Sustained"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spearfield",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressSpearField.webp"
+  },
+  {
+    "id": "spell-totem",
+    "name": "Spell Totem",
+    "tags": [
+      "Conditional",
+      "Duration",
+      "Meta",
+      "Spell",
+      "Totem"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spell_Totem",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidSpellTotem.webp"
+  },
+  {
+    "id": "spellslinger",
+    "name": "Spellslinger",
+    "tags": [
+      "Buff",
+      "Invocation",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spellslinger",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SpellslingerWeaponSkill.webp"
+  },
+  {
+    "id": "spiral-volley",
+    "name": "Spiral Volley",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "Sustained"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spiral_Volley",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerSpiralVolleySkill.webp"
+  },
+  {
+    "id": "spiraling-conspiracy",
+    "name": "Spiraling Conspiracy",
+    "tags": [
+      "AoE",
+      "Chaos",
+      "Duration",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spiraling_Conspiracy",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RoostOfTheRavenKingSwarm.webp"
+  },
+  {
+    "id": "spirit-vessel",
+    "name": "Spirit Vessel",
+    "tags": [
+      "Companion",
+      "Meta",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Spirit_Vessel",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TheAncientOrder.webp"
+  },
+  {
+    "id": "staggering-palm",
+    "name": "Staggering Palm",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Duration",
+      "Melee",
+      "Physical",
+      "Projectile",
+      "Strike",
+      "Wind"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Staggering_Palm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkWindPalm.webp"
+  },
+  {
+    "id": "stampede",
+    "name": "Stampede",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Slam",
+      "Travel"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Stampede",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteStampede.webp"
+  },
+  {
+    "id": "starborn-onslaught",
+    "name": "Starborn Onslaught",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Duration",
+      "Melee",
+      "Physical",
+      "Slam"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Starborn_Onslaught",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HimindrygrSkillIcon.webp"
+  },
+  {
+    "id": "storm-lance",
+    "name": "Storm Lance",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Lightning",
+      "Projectile",
+      "Repeatable",
+      "Sustained"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Storm_Lance",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressOverchargedSpear.webp"
+  },
+  {
+    "id": "storm-wave",
+    "name": "Storm Wave",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Melee"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Storm_Wave",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkStormWave.webp"
+  },
+  {
+    "id": "stormblast-bolts",
+    "name": "Stormblast Bolts",
+    "tags": [
+      "Ammunition",
+      "AoE",
+      "Attack",
+      "Duration",
+      "Lightning",
+      "Projectile"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Stormblast_Bolts",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiegeCascadeStormblast.webp"
+  },
+  {
+    "id": "stormcaller-arrow",
+    "name": "Stormcaller Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Lightning",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Stormcaller_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShockingArrow.webp"
+  },
+  {
+    "id": "summon-infernal-hound",
+    "name": "Summon Infernal Hound",
+    "tags": [
+      "Companion",
+      "Fire",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Summon_Infernal_Hound",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchSummonInfernalFamiliar.webp"
+  },
+  {
+    "id": "sunder",
+    "name": "Sunder",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Payoff",
+      "Slam"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Sunder",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteSunder.webp"
+  },
+  {
+    "id": "supercharged-slam",
+    "name": "Supercharged Slam",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Channelling",
+      "Melee",
+      "Slam",
+      "Staged"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Supercharged_Slam",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteSuperchargedSlam.webp"
+  },
+  {
+    "id": "supporting-fire",
+    "name": "Supporting Fire",
+    "tags": [
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Supporting_Fire",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TacticianDeathFromAboveSkillIcon.webp"
+  },
+  {
+    "id": "sword-slash",
+    "name": "Sword Slash",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Sword_Slash",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandSwordDefaultSkill.webp"
+  },
+  {
+    "id": "tame-beast",
+    "name": "Tame Beast",
+    "tags": [
+      "Companion",
+      "Duration",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Tame_Beast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressTameBeast.webp"
+  },
+  {
+    "id": "temper-weapon",
+    "name": "Temper Weapon",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Channelling",
+      "Fire",
+      "Melee",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Temper_Weapon",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SmithOfKitavaImbueWeaponSkillIcon.webp"
+  },
+  {
+    "id": "tempest-bell",
+    "name": "Tempest Bell",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Conditional",
+      "Duration",
+      "Melee",
+      "Sustained"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Tempest_Bell",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkTempestBell.webp"
+  },
+  {
+    "id": "tempest-flurry",
+    "name": "Tempest Flurry",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Lightning",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Tempest_Flurry",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkTempestFlurry.webp"
+  },
+  {
+    "id": "temporal-chains",
+    "name": "Temporal Chains",
+    "tags": [
+      "AoE",
+      "Curse",
+      "Duration",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Temporal_Chains",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/temporalchains.webp"
+  },
+  {
+    "id": "temporal-rift",
+    "name": "Temporal Rift",
+    "tags": [
+      "Buff",
+      "Persistent",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Temporal_Rift",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistTemporalRift.webp"
+  },
+  {
+    "id": "the-stars-answer",
+    "name": "The Stars Answer",
+    "tags": [
+      "AoE",
+      "Buff",
+      "Cold",
+      "Duration",
+      "Physical",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/The_Stars_Answer",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Runeseeker.webp"
+  },
+  {
+    "id": "thrashing-vines",
+    "name": "Thrashing Vines",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Physical",
+      "Plant",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Thrashing_Vines",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidAwakenedForest.webp"
+  },
+  {
+    "id": "thundergod-s-wrath",
+    "name": "Thundergod's Wrath",
+    "tags": [
+      "Buff",
+      "Lightning",
+      "Meta",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Thundergods_Wrath",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastLightningSpellOnHitSkill.webp"
+  },
+  {
+    "id": "thunderous-leap",
+    "name": "Thunderous Leap",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Detonator",
+      "Lightning",
+      "Melee",
+      "Slam",
+      "Travel"
+    ],
+    "requiredLevel": 9,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Thunderous_Leap",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThunderousLeapSkillIcon.webp"
+  },
+  {
+    "id": "thunderstorm",
+    "name": "Thunderstorm",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Lightning",
+      "Spell",
+      "Storm",
+      "Sustained"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Thunderstorm",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LightningStormSkill.webp"
+  },
+  {
+    "id": "time-freeze",
+    "name": "Time Freeze",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Time_Freeze",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistTimeStop.webp"
+  },
+  {
+    "id": "time-of-need",
+    "name": "Time of Need",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Time_of_Need",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TimeOfNeedSkill.webp"
+  },
+  {
+    "id": "time-snap",
+    "name": "Time Snap",
+    "tags": [
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Time_Snap",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistReloadCooldown.webp"
+  },
+  {
+    "id": "tornado",
+    "name": "Tornado",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Physical",
+      "Spell",
+      "Storm",
+      "Wind"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Tornado",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidTornado.webp"
+  },
+  {
+    "id": "tornado-shot",
+    "name": "Tornado Shot",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Physical",
+      "Projectile",
+      "Repeatable",
+      "Wind"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Tornado_Shot",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerTornadoShotSkill.webp"
+  },
+  {
+    "id": "toxic-domain",
+    "name": "Toxic Domain",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Chaos",
+      "Duration",
+      "Physical",
+      "Plant"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Toxic_Domain",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerToxicDomain.webp"
+  },
+  {
+    "id": "toxic-growth",
+    "name": "Toxic Growth",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Plant",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Toxic_Growth",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonBloomSkill.webp"
+  },
+  {
+    "id": "trail-of-caltrops",
+    "name": "Trail of Caltrops",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Duration",
+      "Hazard",
+      "Persistent",
+      "Physical",
+      "Projectile",
+      "Trigger"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Trail_of_Caltrops",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CaltropsOnDodgeSkillIcon.webp"
+  },
+  {
+    "id": "trinity",
+    "name": "Trinity",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Fire",
+      "Lightning",
+      "Persistent"
+    ],
+    "requiredLevel": 14,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Trinity",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressTrinitySkillIcon.webp"
+  },
+  {
+    "id": "triskelion-cascade",
+    "name": "Triskelion Cascade",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Triskelion_Cascade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionTriskelionCascade.webp"
+  },
+  {
+    "id": "twister",
+    "name": "Twister",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Projectile",
+      "Repeatable",
+      "Wind"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Twister",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwisterSkillIcon.webp"
+  },
+  {
+    "id": "unbound-avatar",
+    "name": "Unbound Avatar",
+    "tags": [
+      "Buff",
+      "Cold",
+      "Conditional",
+      "Duration",
+      "Fire",
+      "Lightning"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": true,
+    "sourceType": "special-or-granted",
+    "poe2dbUrl": "https://poe2db.tw/us/Unbound_Avatar",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkInvokerUnboundAvatar.webp"
+  },
+  {
+    "id": "unearth",
+    "name": "Unearth",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Minion",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Unearth",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchUnearth.webp"
+  },
+  {
+    "id": "unleash",
+    "name": "Unleash",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Unleash",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistUnleash.webp"
+  },
+  {
+    "id": "untether",
+    "name": "Untether",
+    "tags": [
+      "AoE",
+      "Duration",
+      "Physical",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Untether",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AbyssalLivingBomb.webp"
+  },
+  {
+    "id": "valako-s-charge",
+    "name": "Valako's Charge",
+    "tags": [
+      "AoE",
+      "Chaining",
+      "Lightning",
+      "Spell",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Valakos_Charge",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ValakosLuckLightningCoilSkill.webp"
+  },
+  {
+    "id": "vaulting-impact",
+    "name": "Vaulting Impact",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Melee",
+      "Payoff",
+      "Physical",
+      "Slam",
+      "Travel"
+    ],
+    "requiredLevel": 5,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Vaulting_Impact",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkVaultingImpact.webp"
+  },
+  {
+    "id": "verisium-manifestations",
+    "name": "Verisium Manifestations",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Minion",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Verisium_Manifestations",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordManifest.webp"
+  },
+  {
+    "id": "vine-arrow",
+    "name": "Vine Arrow",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaos",
+      "Duration",
+      "Plant",
+      "Projectile",
+      "Repeatable"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "bow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Vine_Arrow",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonVineArrowSkill.webp"
+  },
+  {
+    "id": "virtuous-barrier",
+    "name": "Virtuous Barrier",
+    "tags": [
+      "Buff",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Virtuous_Barrier",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GemBarrier.webp"
+  },
+  {
+    "id": "vivid-stampede",
+    "name": "Vivid Stampede",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Lightning",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Vivid_Stampede",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerVividStagsSkill.webp"
+  },
+  {
+    "id": "void-illusion",
+    "name": "Void Illusion",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Duration",
+      "Persistent",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Void_Illusion",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkVoidIllusion.webp"
+  },
+  {
+    "id": "volatile-dead",
+    "name": "Volatile Dead",
+    "tags": [
+      "AoE",
+      "Fire",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Volatile_Dead",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VolatileDeadWeaponSkill.webp"
+  },
+  {
+    "id": "volcanic-fissure",
+    "name": "Volcanic Fissure",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Fire",
+      "Melee",
+      "Slam",
+      "Sustained"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "one-hand-mace",
+      "two-hand-mace"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Volcanic_Fissure",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteVolcanicFissure.webp"
+  },
+  {
+    "id": "volcano",
+    "name": "Volcano",
+    "tags": [
+      "AoE",
+      "Channelling",
+      "Duration",
+      "Fire",
+      "Projectile",
+      "Spell",
+      "Sustained"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Volcano",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidVolcano.webp"
+  },
+  {
+    "id": "voltaic-barrier",
+    "name": "Voltaic Barrier",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Chaining",
+      "Lightning",
+      "Trigger"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "inferred",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Voltaic_Barrier",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionCracklingBarrier.webp"
+  },
+  {
+    "id": "voltaic-grenade",
+    "name": "Voltaic Grenade",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Grenade",
+      "Lightning",
+      "Projectile"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "crossbow"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Voltaic_Grenade",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShockGrenade.webp"
+  },
+  {
+    "id": "voltaic-mark",
+    "name": "Voltaic Mark",
+    "tags": [
+      "Buff",
+      "Duration",
+      "Lightning",
+      "Mark"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Voltaic_Mark",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShockingMarkSkill.webp"
+  },
+  {
+    "id": "vulnerability",
+    "name": "Vulnerability",
+    "tags": [
+      "AoE",
+      "Curse",
+      "Duration",
+      "Physical",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Vulnerability",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/vulnerability.webp"
+  },
+  {
+    "id": "walking-calamity",
+    "name": "Walking Calamity",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Bear",
+      "Buff",
+      "Conditional",
+      "Duration",
+      "Fire",
+      "Shapeshift",
+      "Trigger"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Walking_Calamity",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWalkingCalamity.webp"
+  },
+  {
+    "id": "war-banner",
+    "name": "War Banner",
+    "tags": [
+      "AoE",
+      "Aura",
+      "Banner",
+      "Buff",
+      "Conditional",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/War_Banner",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarBannerSkill.webp"
+  },
+  {
+    "id": "wardbound-minions",
+    "name": "Wardbound Minions",
+    "tags": [
+      "Duration",
+      "Minion",
+      "Repeatable",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wardbound_Minions",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardboundMinions.webp"
+  },
+  {
+    "id": "wave-of-frost",
+    "name": "Wave of Frost",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Cold",
+      "Melee"
+    ],
+    "requiredLevel": 7,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wave_of_Frost",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkFreezingBackflip.webp"
+  },
+  {
+    "id": "whirling-assault",
+    "name": "Whirling Assault",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Strike"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Whirling_Assault",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkWhirlingAssault.webp"
+  },
+  {
+    "id": "whirling-slash",
+    "name": "Whirling Slash",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Staged",
+      "Strike",
+      "Wind"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [
+      "spear"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Whirling_Slash",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressWhirlingSlash.webp"
+  },
+  {
+    "id": "whirlwind-lance",
+    "name": "Whirlwind Lance",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Duration",
+      "Projectile",
+      "Repeatable",
+      "Wind"
+    ],
+    "requiredLevel": 11,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Whirlwind_Lance",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WindstormLanceSkillIcon.webp"
+  },
+  {
+    "id": "wild-protector",
+    "name": "Wild Protector",
+    "tags": [
+      "Companion",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wild_Protector",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerBearSkill.webp"
+  },
+  {
+    "id": "wildwood-s-gifts",
+    "name": "Wildwood's Gifts",
+    "tags": [
+      "Buff",
+      "Persistent",
+      "Remnant"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wildwoods_Gifts",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TheHollowMaskSkill.webp"
+  },
+  {
+    "id": "wind-blast",
+    "name": "Wind Blast",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Wind"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "quarterstaff"
+    ],
+    "weaponMapping": "curated",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wind_Blast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGaleStrikeSwing.webp"
+  },
+  {
+    "id": "wind-dancer",
+    "name": "Wind Dancer",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Buff",
+      "Melee",
+      "Persistent",
+      "Staged",
+      "Trigger"
+    ],
+    "requiredLevel": 4,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wind_Dancer",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerWindDancerSkill.webp"
+  },
+  {
+    "id": "wind-serpent-s-fury",
+    "name": "Wind Serpent's Fury",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Conditional",
+      "Melee",
+      "Sustained",
+      "Wind"
+    ],
+    "requiredLevel": 13,
+    "weaponTypes": [
+      "any-martial-weapon"
+    ],
+    "weaponMapping": "broad",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wind_Serpents_Fury",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WindSerpentsFurySkillIcon.webp"
+  },
+  {
+    "id": "wing-blast",
+    "name": "Wing Blast",
+    "tags": [
+      "AoE",
+      "Attack",
+      "Melee",
+      "Shapeshift",
+      "Wind",
+      "Wyvern"
+    ],
+    "requiredLevel": 3,
+    "weaponTypes": [
+      "shapeshift"
+    ],
+    "weaponMapping": "form",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wing_Blast",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWingBlast.webp"
+  },
+  {
+    "id": "wither",
+    "name": "Wither",
+    "tags": [
+      "AoE",
+      "Channelling",
+      "Chaos",
+      "Duration",
+      "Spell"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wither",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Wither.webp"
+  },
+  {
+    "id": "withering-presence",
+    "name": "Withering Presence",
+    "tags": [
+      "Aura",
+      "Buff",
+      "Chaos",
+      "Duration",
+      "Persistent"
+    ],
+    "requiredLevel": 1,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Withering_Presence",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWitheringPresence.webp"
+  },
+  {
+    "id": "wolf-pack",
+    "name": "Wolf Pack",
+    "tags": [
+      "Companion",
+      "Minion",
+      "Persistent",
+      "Physical"
+    ],
+    "requiredLevel": 8,
+    "weaponTypes": [],
+    "weaponMapping": "none",
+    "special": false,
+    "sourceType": "skill-gem",
+    "poe2dbUrl": "https://poe2db.tw/us/Wolf_Pack",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidSummonWolf.webp"
+  }
+]

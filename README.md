@@ -7,7 +7,7 @@ A completely client-side Path of Exile 2 random skill picker for theorycrafting 
 - Loads **407 unique skills** from static JSON.
 - Lets the player filter by skill tags and required weapon type.
 - Hides special/item-granted skills by default.
-- Shows up to 20 random matching skills on a presentation wheel.
+- Shows up to 10 random matching skills on a presentation wheel.
 - Can pick directly from the entire matching pool.
 - Provides no build, gear, support-gem, passive-tree, or synergy advice.
 
@@ -42,7 +42,11 @@ Then open `http://localhost:8000`.
 
 ## Credits and disclaimer
 
-Path of Exile 2 and related assets and terminology are property of Grinding Gear Games.
-Game information was manually compiled with reference to PoE2DB.
-This is an unofficial fan project and is not affiliated with or endorsed by Grinding Gear Games or PoE2DB.
-# poe2-skills-random-wheel
+This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
+
+Path of Exile 2, related terminology, and bundled skill icons are &copy; Grinding Gear Games. Icons are used for identification and fan reference only; we claim no ownership of game assets. Skill data was manually compiled with reference to PoE2DB. This is an unofficial fan project for personal, non-commercial use only.
+
+
+## Filter behaviour
+
+Tag and weapon chips cycle through neutral, included, and excluded states. Included tags use AND matching. Included weapons use OR matching. Changing or clearing filters does not automatically rebuild the currently displayed wheel; Spin creates a fresh 10-entry wheel before selecting a result.
